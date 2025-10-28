@@ -1,4 +1,4 @@
-# Library B  OOK Checkout System
+# Library BOOK Checkout System
 
 ## Project Overview
 The *Library Checkout System* is a desktop application developed 
